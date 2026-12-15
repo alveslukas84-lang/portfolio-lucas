@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Alves | Cybersecurity</title>
+  <meta name="description" content="Lucas Alves — estudante de Cibersegurança, com foco em segurança da informação, redes e Linux." />
+
+  <!-- Open Graph: como o link aparece ao ser compartilhado -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lucas Alves | Cybersecurity" />
+  <meta property="og:description" content="Lucas Alves — estudante de Cibersegurança, com foco em segurança da informação, redes e Linux." />
+
+  <!-- Favicon em SVG: iniciais com acento verde -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0e13'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%233ddc97'%3E%3E_%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Marca o documento como JS-ativo antes da primeira pintura -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+  <script src="terminal.js" defer></script>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" title="Topo">lucas<span class="dim">@</span>sec<span class="cursor">_</span></a>
+    <nav>
+      <a href="#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="#formacao" data-i18n="nav.education">Formação</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <button class="lang-toggle" id="langToggle" aria-label="Trocar idioma">PT / EN</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="prompt"><span class="dim">$</span> <span id="typed">whoami</span></p>
+      <h1>Lucas Alves</h1>
+      <p class="role" data-i18n="hero.role">Estudante de Cibersegurança · Entusiasta de Segurança da Informação · Professor de Inglês</p>
+      <p class="hero-sub" data-i18n="hero.sub">Aprendendo a proteger sistemas, entender redes e construir software mais seguro.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
+        <a class="btn ghost" href="#contato" data-i18n="hero.cta2">Entrar em contato</a>
+      </div>
+    </section>
+
+    <section id="terminal" class="block reveal">
+      <h2><span class="dim">01.</span> <span data-i18n="term.title">Terminal</span></h2>
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-title">lucas@sec — bash</span>
+          <button type="button" class="term-clear" id="termClear" data-i18n="term.clear">limpar</button>
+        </div>
+        <div class="term-output" id="termOutput" aria-live="polite"></div>
+        <form class="term-form" id="termForm" autocomplete="off">
+          <label for="termInput" class="term-prompt">lucas@sec:~$</label>
+          <input id="termInput" type="text" spellcheck="false" aria-describedby="termHint" />
+        </form>
+      </div>
+      <p class="muted term-hint" id="termHint" data-i18n="term.hint">Digite help para ver os comandos.</p>
+    </section>
+
+    <section id="sobre" class="block reveal">
+      <h2><span class="dim">02.</span> <span data-i18n="about.title">Sobre</span></h2>
+      <p data-i18n="about.text">Professor de inglês com experiência em desenvolver comunicação e confiança em alunos. Hoje estudo Cibersegurança na UniCesumar, com interesse crescente em segurança da informação, redes, gestão de riscos e tecnologias emergentes.</p>
+      <p data-i18n="about.text2">A experiência em educação reforçou minha comunicação, resolução de problemas e habilidades interpessoais, que levo para a área técnica. Busco crescer em ambientes de tecnologia e segurança, aprendendo continuamente.</p>
+    </section>
+
+    <section id="formacao" class="block reveal">
+      <h2><span class="dim">03.</span> <span data-i18n="edu.title">Formação</span></h2>
+      <div class="item">
+        <div class="item-head">
+          <h3 data-i18n="edu.cyber">Tecnólogo em Cibersegurança</h3>
+          <span class="tag" data-i18n="edu.cyber.status">Em andamento</span>
+        </div>
+        <p class="muted">UniCesumar</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3 data-i18n="exp.title">Professor de Inglês</h3>
+          <span class="tag">2023</span>
+        </div>
+        <p class="muted">KNN Idiomas · <span data-i18n="exp.period">fev. a nov. de 2023</span></p>
+      </div>
+    </section>
+
+    <section id="skills" class="block reveal">
+      <h2><span class="dim">04.</span> <span data-i18n="skills.title">Skills</span></h2>
+      <ul class="skills">
+        <li>Cibersegurança</li>
+        <li>Linux</li>
+        <li>Redes</li>
+        <li>Python</li>
+        <li>C <span class="muted" data-i18n="skills.learning">(em aprendizado)</span></li>
+      </ul>
+      <h3 class="sub-title" data-i18n="skills.langs">Idiomas</h3>
+      <ul class="langs">
+        <li><span data-i18n="skills.english">Inglês</span> <span class="level" data-i18n="level.fluent">Fluente</span></li>
+        <li><span data-i18n="skills.spanish">Espanhol</span> <span class="level" data-i18n="level.advanced">Avançado</span></li>
+        <li><span data-i18n="skills.french">Francês</span> <span class="level" data-i18n="level.advanced">Avançado</span></li>
+      </ul>
+    </section>
+
+    <section id="projetos" class="block reveal">
+      <h2><span class="dim">05.</span> <span data-i18n="projects.title">Projetos</span></h2>
+      <div class="cards">
+        <article class="card">
+          <span class="tag" data-i18n="projects.soon">Em breve</span>
+          <h3 data-i18n="projects.p1.title">Projeto em construção</h3>
+          <p class="muted" data-i18n="projects.p1.desc">Ferramentas de segurança em Python e C, documentadas no GitHub.</p>
+        </article>
+        <article class="card">
+          <span class="tag" data-i18n="projects.soon">Em breve</span>
+          <h3 data-i18n="projects.p2.title">Projeto em construção</h3>
+          <p class="muted" data-i18n="projects.p2.desc">Laboratórios práticos com TryHackMe e máquinas virtuais.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="block reveal">
+      <h2><span class="dim">06.</span> <span data-i18n="contact.title">Contato</span></h2>
+      <p data-i18n="contact.text">Aberto a oportunidades, estágios e conversas sobre segurança da informação.</p>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/lucas-alves-1a989b146/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Lucas Alves · <span data-i18n="footer.text">Feito com HTML, CSS e JS puros</span></p>
+  </footer>
+</body>
+</html>
