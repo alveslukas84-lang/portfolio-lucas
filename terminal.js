@@ -7,7 +7,7 @@ const termText = {
   pt: {
     welcome: "Bem-vindo. Digite help para ver os comandos.",
     help: "Comandos disponíveis:\n  help        mostra esta lista\n  whoami      quem é o Lucas\n  formacao    formação e experiência\n  skills      competências\n  projetos    status dos projetos\n  contato     como entrar em contato\n  clear       limpa o terminal",
-    whoami: "Lucas Alves — estudante de Cibersegurança, tentando com foco em segurança da informação, redes e Linux.",
+    whoami: "Lucas Alves — estudante de Cibersegurança, com foco em segurança da informação, redes e Linux.",
     formacao: "Tecnólogo em Cibersegurança · UniCesumar · em andamento\nProfessor de Inglês · KNN Idiomas · fev. a nov. de 2023",
     skills: "Cibersegurança · Linux · Redes · Python · C (em aprendizado)\nIdiomas: Inglês (fluente) · Espanhol (avançado) · Francês (avançado)",
     projetos: "Projetos em construção. Acompanhe a seção #projetos.",
